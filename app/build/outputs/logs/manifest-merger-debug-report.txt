@@ -1,0 +1,911 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:2:1-123:12
+INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:2:1-123:12
+INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:2:1-123:12
+INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:2:1-123:12
+MERGED from [androidx.databinding:viewbinding:8.5.0] C:\Users\apolo\.gradle\caches\transforms-4\a87742306c47dd06ce76b88b49470801\transformed\viewbinding-8.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\apolo\.gradle\caches\transforms-4\da668a66c89a5bad7f2a2531256d6cd4\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\apolo\.gradle\caches\transforms-4\e5374416543d82ffdc142c3a4c4ef4c3\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\apolo\.gradle\caches\transforms-4\52006a17364495b355a056a03bf3dd92\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\apolo\.gradle\caches\transforms-4\c9b0c572bd90f638c4f707e88bcdd2ad\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\apolo\.gradle\caches\transforms-4\176be08f436b143a1dd7ec3d6da7b84d\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\apolo\.gradle\caches\transforms-4\750f9b4b9be99b1b6d4e3f466ec2af8f\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-ads:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\08ec0bb3267d9f5a1e526278b2e9934e\transformed\play-services-ads-22.6.0\AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\e0d99e0d78f0e7255a90ebd7591fae76\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:17:1-95:12
+MERGED from [com.google.android.gms:play-services-ads-base:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\0e33e8f93e67df3ea42bf5d7350dbf57\transformed\play-services-ads-base-22.6.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.ump:user-messaging-platform:2.1.0] C:\Users\apolo\.gradle\caches\transforms-4\348322e8a5ec778bd0bbc3d8897ef943\transformed\user-messaging-platform-2.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\a499a967f27efe2dc07a8f90fbfdb0d5\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\apolo\.gradle\caches\transforms-4\e6a67c8fd9135dbee428fa0c011c02d9\transformed\play-services-appset-16.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c96de8475f72553e1e4f82f08b8365a8\transformed\play-services-base-18.0.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\apolo\.gradle\caches\transforms-4\df3e201446d9d581cb256aae029c0d71\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\13e19dcce7dffeff16509ba69c37244d\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\apolo\.gradle\caches\transforms-4\946b62e280022912d3748d7e8d894216\transformed\play-services-basement-18.2.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\apolo\.gradle\caches\transforms-4\73c3398444cc5ff84bc9b9deac90eda0\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\apolo\.gradle\caches\transforms-4\a6b7ff4b97479f985dd73a9ba24f632c\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\d214e928939a6e6e2862c5259d3cbc7a\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\b1e9b69c58fe0a7fe3f1ea323b77ec2e\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\0ed74b42404672cb5551a561fc9a20a2\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\0b63847bc39bd98646b2f432a3066f45\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\1eb8bc594d802d91e0d47e6c2ff1e3a9\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\fd218d0550a48af048d13ef85b5b5e75\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.work:work-runtime-ktx:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\43b908d30f2c9093f67ef28fdba03479\transformed\work-runtime-ktx-2.9.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\apolo\.gradle\caches\transforms-4\baf6bc50bac66efa53be14ff72a1c87b\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\2c263f79621bf580b5ccd5d92aafbddb\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\0015554d0a21bf1013462593c71fca84\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\ed228cf18fe8ce4715ca31e117101a57\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\d1ee00e069819106835cccc8121f7772\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\44e9214030ba014fea103fc1996fcd81\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\a9de4b1af898da7bf5fc528843f0184a\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\6bdc3054481af074a66fb39118f0b606\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\apolo\.gradle\caches\transforms-4\7edb43933ef4d872f01f6247e8d2c1d5\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\e9e2ad660f8abee416026743853aa1f6\transformed\lifecycle-service-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\796a1956ad45cf4e1fe089a738e70906\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\5978ecdc773d9bf4909cfdcd3af64875\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\9f3644ca9ad3b8f3a439616093586a7b\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\445e4956c2a1ddc7c36b694b14b534a6\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\c68fd5ea943a787aa7812a97a9249cdf\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\0029a16df76c24415c2d206a2a376634\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-ktx:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\c5c3eda3f80182f533901854c50c3115\transformed\room-ktx-2.5.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\f1dd54ae5ab7c59d0a09ec47a9fbd2d1\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.3.0] C:\Users\apolo\.gradle\caches\transforms-4\6cc172eae05bb26e46db30944b930162\transformed\sqlite-framework-2.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\f16a364743956c1682cec136a2d51fd7\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\3671fb9d2bc5dc2426a3cd2ce6dc2098\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\971d8914ec03db306028b827ab95c1cc\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\7ae63bec9e8d7f4cbc72460b1dd7c22e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\3b338109d98ba8e9d0818a59e7e82738\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\dc593b96d8b89cfc2571961e56d1eba5\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\apolo\.gradle\caches\transforms-4\34b5382d811f1678ef4cf0679bf3fd96\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\64cfc15aa48806dbfaf0226249fcd9f8\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c8f2f289f2a5cca4b115541a2eaa1f68\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\1b0b4e8a83c4d7b4241f1ad492b255da\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.3.0] C:\Users\apolo\.gradle\caches\transforms-4\378092bbd5db5acc33dd617ecb88551f\transformed\sqlite-2.3.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:6:5-67
+MERGED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:7:5-78
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:7:22-75
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:8:5-77
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:26:5-77
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:8:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:9:5-89
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:9:22-86
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:10:5-77
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:10:22-74
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:11:5-81
+REJECTED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:30:5-32:31
+REJECTED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:11:22-78
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:12:5-79
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:12:22-76
+uses-permission#android.permission.USE_EXACT_ALARM
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:13:5-74
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:13:22-71
+uses-permission#android.permission.QUERY_ALL_PACKAGES
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:14:5-15:53
+	tools:ignore
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:15:9-50
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:14:22-74
+uses-permission#android.permission.CAMERA
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:16:5-65
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:16:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:17:5-71
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:17:22-68
+uses-permission#android.permission.PACKAGE_USAGE_STATS
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:18:5-19:47
+	tools:ignore
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:19:9-44
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:18:22-75
+application
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:21:5-122:19
+INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:21:5-122:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\apolo\.gradle\caches\transforms-4\da668a66c89a5bad7f2a2531256d6cd4\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\apolo\.gradle\caches\transforms-4\da668a66c89a5bad7f2a2531256d6cd4\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\apolo\.gradle\caches\transforms-4\e5374416543d82ffdc142c3a4c4ef4c3\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\apolo\.gradle\caches\transforms-4\e5374416543d82ffdc142c3a4c4ef4c3\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:53:5-93:19
+MERGED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:53:5-93:19
+MERGED from [com.google.android.gms:play-services-ads-base:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\0e33e8f93e67df3ea42bf5d7350dbf57\transformed\play-services-ads-base-22.6.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-ads-base:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\0e33e8f93e67df3ea42bf5d7350dbf57\transformed\play-services-ads-base-22.6.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\a499a967f27efe2dc07a8f90fbfdb0d5\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\a499a967f27efe2dc07a8f90fbfdb0d5\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\apolo\.gradle\caches\transforms-4\e6a67c8fd9135dbee428fa0c011c02d9\transformed\play-services-appset-16.0.1\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\apolo\.gradle\caches\transforms-4\e6a67c8fd9135dbee428fa0c011c02d9\transformed\play-services-appset-16.0.1\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c96de8475f72553e1e4f82f08b8365a8\transformed\play-services-base-18.0.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c96de8475f72553e1e4f82f08b8365a8\transformed\play-services-base-18.0.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\apolo\.gradle\caches\transforms-4\df3e201446d9d581cb256aae029c0d71\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\apolo\.gradle\caches\transforms-4\df3e201446d9d581cb256aae029c0d71\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\13e19dcce7dffeff16509ba69c37244d\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\13e19dcce7dffeff16509ba69c37244d\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\apolo\.gradle\caches\transforms-4\946b62e280022912d3748d7e8d894216\transformed\play-services-basement-18.2.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\apolo\.gradle\caches\transforms-4\946b62e280022912d3748d7e8d894216\transformed\play-services-basement-18.2.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\6bdc3054481af074a66fb39118f0b606\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\6bdc3054481af074a66fb39118f0b606\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\7ae63bec9e8d7f4cbc72460b1dd7c22e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\7ae63bec9e8d7f4cbc72460b1dd7c22e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\3b338109d98ba8e9d0818a59e7e82738\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\3b338109d98ba8e9d0818a59e7e82738\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:26:9-35
+	android:label
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:24:9-41
+	android:roundIcon
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:25:9-54
+	android:icon
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:23:9-43
+	android:allowBackup
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:22:9-35
+	android:theme
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:27:9-46
+meta-data#com.google.android.gms.ads.APPLICATION_ID
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:30:9-32:70
+	android:value
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:32:13-67
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:31:13-69
+activity#com.jblocker.app.ui.splash.SplashActivity
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:35:9-43:20
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:37:13-36
+	android:theme
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:38:13-57
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:36:13-53
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:39:13-42:29
+action#android.intent.action.MAIN
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:40:17-69
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:40:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:41:17-77
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:41:27-74
+activity#com.jblocker.app.ui.permission.PermissionActivity
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:46:9-49:53
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:48:13-37
+	android:theme
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:49:13-50
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:47:13-61
+activity#com.jblocker.app.ui.main.MainActivity
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:52:9-55:53
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:54:13-37
+	android:theme
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:55:13-50
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:53:13-49
+activity#com.jblocker.app.ui.appcontrol.AppControlActivity
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:58:9-61:66
+	android:parentActivityName
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:61:13-63
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:60:13-37
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:59:13-61
+activity#com.jblocker.app.ui.schedule.ScheduleBlockActivity
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:64:9-67:66
+	android:parentActivityName
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:67:13-63
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:66:13-37
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:65:13-62
+service#com.jblocker.app.overlay.CameraBlockOverlayService
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:70:9-77:19
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:72:13-37
+	android:foregroundServiceType
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:73:13-55
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:71:13-62
+property#android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:74:13-76:51
+	android:value
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:76:17-48
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:75:17-76
+service#com.jblocker.app.service.CameraMonitorService
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:80:9-87:19
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:82:13-37
+	android:foregroundServiceType
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:83:13-55
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:81:13-57
+service#com.jblocker.app.service.BlockerAccessibilityService
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:90:9-101:19
+	android:label
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:93:13-45
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:92:13-37
+	android:permission
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:94:13-79
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:91:13-64
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:95:13-97:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:96:17-92
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:96:25-89
+meta-data#android.accessibilityservice
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:98:13-100:72
+	android:resource
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:100:17-69
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:99:17-60
+receiver#com.jblocker.app.schedule.BootReceiver
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:104:9-110:20
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:106:13-36
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:105:13-50
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:107:13-109:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:108:17-79
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:108:25-76
+receiver#com.jblocker.app.schedule.ScheduleAlarmReceiver
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:113:9-120:20
+	android:exported
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:115:13-37
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:114:13-59
+intent-filter#action:name:com.jblocker.app.ACTION_END_BLOCK+action:name:com.jblocker.app.ACTION_START_BLOCK
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:116:13-119:29
+action#com.jblocker.app.ACTION_START_BLOCK
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:117:17-78
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:117:25-75
+action#com.jblocker.app.ACTION_END_BLOCK
+ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:118:17-76
+	android:name
+		ADDED from D:\JBLOCKER\app\src\main\AndroidManifest.xml:118:25-73
+uses-sdk
+INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml
+INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.5.0] C:\Users\apolo\.gradle\caches\transforms-4\a87742306c47dd06ce76b88b49470801\transformed\viewbinding-8.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.5.0] C:\Users\apolo\.gradle\caches\transforms-4\a87742306c47dd06ce76b88b49470801\transformed\viewbinding-8.5.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\apolo\.gradle\caches\transforms-4\da668a66c89a5bad7f2a2531256d6cd4\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\apolo\.gradle\caches\transforms-4\da668a66c89a5bad7f2a2531256d6cd4\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\apolo\.gradle\caches\transforms-4\e5374416543d82ffdc142c3a4c4ef4c3\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\apolo\.gradle\caches\transforms-4\e5374416543d82ffdc142c3a4c4ef4c3\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\apolo\.gradle\caches\transforms-4\52006a17364495b355a056a03bf3dd92\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\apolo\.gradle\caches\transforms-4\52006a17364495b355a056a03bf3dd92\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\apolo\.gradle\caches\transforms-4\c9b0c572bd90f638c4f707e88bcdd2ad\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\apolo\.gradle\caches\transforms-4\c9b0c572bd90f638c4f707e88bcdd2ad\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\apolo\.gradle\caches\transforms-4\176be08f436b143a1dd7ec3d6da7b84d\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\apolo\.gradle\caches\transforms-4\176be08f436b143a1dd7ec3d6da7b84d\transformed\viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\apolo\.gradle\caches\transforms-4\750f9b4b9be99b1b6d4e3f466ec2af8f\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\apolo\.gradle\caches\transforms-4\750f9b4b9be99b1b6d4e3f466ec2af8f\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\08ec0bb3267d9f5a1e526278b2e9934e\transformed\play-services-ads-22.6.0\AndroidManifest.xml:21:5-23:52
+MERGED from [com.google.android.gms:play-services-ads:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\08ec0bb3267d9f5a1e526278b2e9934e\transformed\play-services-ads-22.6.0\AndroidManifest.xml:21:5-23:52
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\e0d99e0d78f0e7255a90ebd7591fae76\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\e0d99e0d78f0e7255a90ebd7591fae76\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-ads-base:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\0e33e8f93e67df3ea42bf5d7350dbf57\transformed\play-services-ads-base-22.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-base:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\0e33e8f93e67df3ea42bf5d7350dbf57\transformed\play-services-ads-base-22.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.ump:user-messaging-platform:2.1.0] C:\Users\apolo\.gradle\caches\transforms-4\348322e8a5ec778bd0bbc3d8897ef943\transformed\user-messaging-platform-2.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.ump:user-messaging-platform:2.1.0] C:\Users\apolo\.gradle\caches\transforms-4\348322e8a5ec778bd0bbc3d8897ef943\transformed\user-messaging-platform-2.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\a499a967f27efe2dc07a8f90fbfdb0d5\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\a499a967f27efe2dc07a8f90fbfdb0d5\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\apolo\.gradle\caches\transforms-4\e6a67c8fd9135dbee428fa0c011c02d9\transformed\play-services-appset-16.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] C:\Users\apolo\.gradle\caches\transforms-4\e6a67c8fd9135dbee428fa0c011c02d9\transformed\play-services-appset-16.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c96de8475f72553e1e4f82f08b8365a8\transformed\play-services-base-18.0.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c96de8475f72553e1e4f82f08b8365a8\transformed\play-services-base-18.0.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\apolo\.gradle\caches\transforms-4\df3e201446d9d581cb256aae029c0d71\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\apolo\.gradle\caches\transforms-4\df3e201446d9d581cb256aae029c0d71\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\13e19dcce7dffeff16509ba69c37244d\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\13e19dcce7dffeff16509ba69c37244d\transformed\play-services-measurement-base-20.1.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\apolo\.gradle\caches\transforms-4\946b62e280022912d3748d7e8d894216\transformed\play-services-basement-18.2.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\apolo\.gradle\caches\transforms-4\946b62e280022912d3748d7e8d894216\transformed\play-services-basement-18.2.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\apolo\.gradle\caches\transforms-4\73c3398444cc5ff84bc9b9deac90eda0\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\apolo\.gradle\caches\transforms-4\73c3398444cc5ff84bc9b9deac90eda0\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\apolo\.gradle\caches\transforms-4\a6b7ff4b97479f985dd73a9ba24f632c\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\apolo\.gradle\caches\transforms-4\a6b7ff4b97479f985dd73a9ba24f632c\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\d214e928939a6e6e2862c5259d3cbc7a\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\d214e928939a6e6e2862c5259d3cbc7a\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\b1e9b69c58fe0a7fe3f1ea323b77ec2e\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\b1e9b69c58fe0a7fe3f1ea323b77ec2e\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\0ed74b42404672cb5551a561fc9a20a2\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\0ed74b42404672cb5551a561fc9a20a2\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\0b63847bc39bd98646b2f432a3066f45\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\0b63847bc39bd98646b2f432a3066f45\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\1eb8bc594d802d91e0d47e6c2ff1e3a9\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\1eb8bc594d802d91e0d47e6c2ff1e3a9\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\fd218d0550a48af048d13ef85b5b5e75\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\fd218d0550a48af048d13ef85b5b5e75\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.work:work-runtime-ktx:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\43b908d30f2c9093f67ef28fdba03479\transformed\work-runtime-ktx-2.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\43b908d30f2c9093f67ef28fdba03479\transformed\work-runtime-ktx-2.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\apolo\.gradle\caches\transforms-4\baf6bc50bac66efa53be14ff72a1c87b\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\apolo\.gradle\caches\transforms-4\baf6bc50bac66efa53be14ff72a1c87b\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\2c263f79621bf580b5ccd5d92aafbddb\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\2c263f79621bf580b5ccd5d92aafbddb\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\0015554d0a21bf1013462593c71fca84\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\0015554d0a21bf1013462593c71fca84\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\ed228cf18fe8ce4715ca31e117101a57\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\ed228cf18fe8ce4715ca31e117101a57\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\d1ee00e069819106835cccc8121f7772\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\apolo\.gradle\caches\transforms-4\d1ee00e069819106835cccc8121f7772\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\44e9214030ba014fea103fc1996fcd81\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\44e9214030ba014fea103fc1996fcd81\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\a9de4b1af898da7bf5fc528843f0184a\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\a9de4b1af898da7bf5fc528843f0184a\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\6bdc3054481af074a66fb39118f0b606\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\6bdc3054481af074a66fb39118f0b606\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\apolo\.gradle\caches\transforms-4\7edb43933ef4d872f01f6247e8d2c1d5\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\apolo\.gradle\caches\transforms-4\7edb43933ef4d872f01f6247e8d2c1d5\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\e9e2ad660f8abee416026743853aa1f6\transformed\lifecycle-service-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\e9e2ad660f8abee416026743853aa1f6\transformed\lifecycle-service-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\796a1956ad45cf4e1fe089a738e70906\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\796a1956ad45cf4e1fe089a738e70906\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\5978ecdc773d9bf4909cfdcd3af64875\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\5978ecdc773d9bf4909cfdcd3af64875\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\9f3644ca9ad3b8f3a439616093586a7b\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\9f3644ca9ad3b8f3a439616093586a7b\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\445e4956c2a1ddc7c36b694b14b534a6\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\445e4956c2a1ddc7c36b694b14b534a6\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\c68fd5ea943a787aa7812a97a9249cdf\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\c68fd5ea943a787aa7812a97a9249cdf\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\0029a16df76c24415c2d206a2a376634\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\0029a16df76c24415c2d206a2a376634\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-ktx:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\c5c3eda3f80182f533901854c50c3115\transformed\room-ktx-2.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\c5c3eda3f80182f533901854c50c3115\transformed\room-ktx-2.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\f1dd54ae5ab7c59d0a09ec47a9fbd2d1\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\f1dd54ae5ab7c59d0a09ec47a9fbd2d1\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.0] C:\Users\apolo\.gradle\caches\transforms-4\6cc172eae05bb26e46db30944b930162\transformed\sqlite-framework-2.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.0] C:\Users\apolo\.gradle\caches\transforms-4\6cc172eae05bb26e46db30944b930162\transformed\sqlite-framework-2.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\f16a364743956c1682cec136a2d51fd7\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\f16a364743956c1682cec136a2d51fd7\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\3671fb9d2bc5dc2426a3cd2ce6dc2098\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\3671fb9d2bc5dc2426a3cd2ce6dc2098\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\971d8914ec03db306028b827ab95c1cc\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\971d8914ec03db306028b827ab95c1cc\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\7ae63bec9e8d7f4cbc72460b1dd7c22e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\7ae63bec9e8d7f4cbc72460b1dd7c22e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\3b338109d98ba8e9d0818a59e7e82738\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\3b338109d98ba8e9d0818a59e7e82738\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\dc593b96d8b89cfc2571961e56d1eba5\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\dc593b96d8b89cfc2571961e56d1eba5\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\apolo\.gradle\caches\transforms-4\34b5382d811f1678ef4cf0679bf3fd96\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\apolo\.gradle\caches\transforms-4\34b5382d811f1678ef4cf0679bf3fd96\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\64cfc15aa48806dbfaf0226249fcd9f8\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\64cfc15aa48806dbfaf0226249fcd9f8\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c8f2f289f2a5cca4b115541a2eaa1f68\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c8f2f289f2a5cca4b115541a2eaa1f68\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\1b0b4e8a83c4d7b4241f1ad492b255da\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\apolo\.gradle\caches\transforms-4\1b0b4e8a83c4d7b4241f1ad492b255da\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.3.0] C:\Users\apolo\.gradle\caches\transforms-4\378092bbd5db5acc33dd617ecb88551f\transformed\sqlite-2.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.3.0] C:\Users\apolo\.gradle\caches\transforms-4\378092bbd5db5acc33dd617ecb88551f\transformed\sqlite-2.3.0\AndroidManifest.xml:20:5-44
+	tools:overrideLibrary
+		ADDED from [com.google.android.gms:play-services-ads:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\08ec0bb3267d9f5a1e526278b2e9934e\transformed\play-services-ads-22.6.0\AndroidManifest.xml:23:9-49
+	android:targetSdkVersion
+		INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\JBLOCKER\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\3b338109d98ba8e9d0818a59e7e82738\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\apolo\.gradle\caches\transforms-4\3b338109d98ba8e9d0818a59e7e82738\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\apolo\.gradle\caches\transforms-4\6e1922dbbda3d89693a1c3fa7903e178\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:25:22-76
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\a499a967f27efe2dc07a8f90fbfdb0d5\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\a499a967f27efe2dc07a8f90fbfdb0d5\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:26:22-76
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:27:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:27:22-79
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:28:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:28:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_TOPICS
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:29:5-83
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:29:22-80
+queries
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:35:5-51:15
+intent#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+data:scheme:https
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:38:9-44:18
+action#android.intent.action.VIEW
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:39:13-65
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:39:21-62
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:41:13-74
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:41:23-71
+data
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:43:13-44
+	android:scheme
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:43:19-41
+intent#action:name:android.support.customtabs.action.CustomTabsService
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:47:9-49:18
+action#android.support.customtabs.action.CustomTabsService
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:48:13-90
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:48:21-87
+activity#com.google.android.gms.ads.AdActivity
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:56:9-61:43
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:59:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:61:13-40
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:58:13-122
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:60:13-61
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:57:13-65
+provider#com.google.android.gms.ads.MobileAdsInitProvider
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:63:9-68:43
+	android:authorities
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:65:13-73
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:66:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:68:13-40
+	android:initOrder
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:67:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:64:13-76
+service#com.google.android.gms.ads.AdService
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:70:9-74:43
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:72:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:73:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:74:13-40
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:71:13-64
+activity#com.google.android.gms.ads.OutOfContextTestingActivity
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:76:9-80:43
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:79:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:80:13-40
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:78:13-122
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:77:13-82
+activity#com.google.android.gms.ads.NotificationHandlerActivity
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:81:9-88:43
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:83:13-46
+	android:launchMode
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:85:13-44
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:84:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:88:13-40
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:87:13-72
+	android:taskAffinity
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:86:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:82:13-82
+property#android.adservices.AD_SERVICES_CONFIG
+ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:90:9-92:62
+	android:resource
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:92:13-59
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:22.6.0] C:\Users\apolo\.gradle\caches\transforms-4\6d85cc2a3ae9e56ea7280b5063b5b1c6\transformed\play-services-ads-lite-22.6.0\AndroidManifest.xml:91:13-65
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c96de8475f72553e1e4f82f08b8365a8\transformed\play-services-base-18.0.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c96de8475f72553e1e4f82f08b8365a8\transformed\play-services-base-18.0.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c96de8475f72553e1e4f82f08b8365a8\transformed\play-services-base-18.0.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] C:\Users\apolo\.gradle\caches\transforms-4\c96de8475f72553e1e4f82f08b8365a8\transformed\play-services-base-18.0.0\AndroidManifest.xml:20:19-85
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:25:5-68
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:23:5-68
+MERGED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] C:\Users\apolo\.gradle\caches\transforms-4\ea42abf365dfbc4936fcf656499931e9\transformed\play-services-measurement-sdk-api-20.1.2\AndroidManifest.xml:25:22-65
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\apolo\.gradle\caches\transforms-4\946b62e280022912d3748d7e8d894216\transformed\play-services-basement-18.2.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\apolo\.gradle\caches\transforms-4\946b62e280022912d3748d7e8d894216\transformed\play-services-basement-18.2.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\apolo\.gradle\caches\transforms-4\946b62e280022912d3748d7e8d894216\transformed\play-services-basement-18.2.0\AndroidManifest.xml:22:13-58
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:116:13-120:29
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] C:\Users\apolo\.gradle\caches\transforms-4\195c0b48c2e237fd01e6e4b4cf05bfc7\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:25-85
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.jblocker.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.jblocker.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\apolo\.gradle\caches\transforms-4\2ca0d83ec6d1dad5ee7b0adfbb325b7b\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\6bdc3054481af074a66fb39118f0b606\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\6bdc3054481af074a66fb39118f0b606\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\apolo\.gradle\caches\transforms-4\6bdc3054481af074a66fb39118f0b606\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:24:13-50
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\apolo\.gradle\caches\transforms-4\b823ea43aa696471f71c000eb4150ab6\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.5.0] C:\Users\apolo\.gradle\caches\transforms-4\5b4079a23fe8d63ef666f277191bf582\transformed\room-runtime-2.5.0\AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\apolo\.gradle\caches\transforms-4\3ff2be78e9a062fba03e4c984a00ed01\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#007AFF</color>
+    <color name="background">#F2F2F7</color>
+    <color name="black">#000000</color>
+    <color name="block_button_blocked">#FF3B30</color>
+    <color name="block_button_unblocked">#34C759</color>
+    <color name="blocked">#FF3B30</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_border">#E5E5EA</color>
+    <color name="day_selected">#007AFF</color>
+    <color name="day_unselected">#E5E5EA</color>
+    <color name="divider">#E5E5EA</color>
+    <color name="gray">#8E8E93</color>
+    <color name="gray_dark">#6E6E73</color>
+    <color name="gray_light">#F0F2F5</color>
+    <color name="green">#34C759</color>
+    <color name="green_dark">#2E7D32</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="ic_launcher_background">#1976D2</color>
+    <color name="orange">#FF9500</color>
+    <color name="overlay_background">#F0000000</color>
+    <color name="primary">#007AFF</color>
+    <color name="primary_dark">#0056CC</color>
+    <color name="primary_light">#4DA3FF</color>
+    <color name="red">#FF3B30</color>
+    <color name="red_dark">#C62828</color>
+    <color name="red_light">#FFEBEE</color>
+    <color name="schedule_card_bg">#F0F8FF</color>
+    <color name="schedule_card_border">#007AFF</color>
+    <color name="switch_off">#E5E5EA</color>
+    <color name="switch_on">#34C759</color>
+    <color name="teal">#007AFF</color>
+    <color name="teal_dark">#0056CC</color>
+    <color name="text_hint">#8E8E93</color>
+    <color name="unblocked">#34C759</color>
+    <color name="white">#FFFFFF</color>
+    <string name="accessibility_service">Accessibility Service</string>
+    <string name="accessibility_service_desc">Required to detect camera/mic app usage</string>
+    <string name="accessibility_service_description">JBLOCKER needs accessibility access to detect when camera or microphone apps are opened, so it can show the blocking screen to protect your privacy.</string>
+    <string name="active_schedules">Active Schedules</string>
+    <string name="add_new_schedule">+ Add New Schedule</string>
+    <string name="am">AM</string>
+    <string name="app_control">App Control</string>
+    <string name="app_control_title">App Control (Whitelist Apps)</string>
+    <string name="app_name">JBLOCKER</string>
+    <string name="block">BLOCK</string>
+    <string name="camera">Camera</string>
+    <string name="camera_blocked">Camera Blocked</string>
+    <string name="camera_mic_blocked">Camera and microphone are now blocked</string>
+    <string name="camera_mic_unblocked">Camera and microphone are now unblocked</string>
+    <string name="camera_perm_desc">To get necessary information about camera</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear_all">Clear All</string>
+    <string name="close_this_app">CLOSE THIS APP</string>
+    <string name="day_fri">F</string>
+    <string name="day_mon">M</string>
+    <string name="day_sat">S</string>
+    <string name="day_sun">S</string>
+    <string name="day_thu">T</string>
+    <string name="day_tue">T</string>
+    <string name="day_wed">W</string>
+    <string name="delete_schedule">Delete</string>
+    <string name="device_usage_desc">To get information about which apps on your device has camera access</string>
+    <string name="device_usage_state">Device Usage State</string>
+    <string name="end_time">End Time</string>
+    <string name="everyday">Everyday</string>
+    <string name="first_run_message">This app uses Android\'s official privacy toggle APIs to block/unblock camera and microphone globally.\n\nOn Android 12+, it uses SensorPrivacyManager for hardware-level blocking.\n\nOn older versions, it shows overlay warnings when apps try to access sensors.</string>
+    <string name="first_run_title">Welcome to JBLOCKER</string>
+    <string name="got_it">Got it</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="mic_blocked">Microphone Blocked</string>
+    <string name="mic_perm_desc">To protect microphone privacy</string>
+    <string name="microphone">Microphone</string>
+    <string name="no_schedules">No active schedules</string>
+    <string name="notification">Notification</string>
+    <string name="notification_channel_desc">Notifications for scheduled privacy blocks</string>
+    <string name="notification_channel_name">Privacy Block Notifications</string>
+    <string name="notification_desc">To notify you about camera and mic status</string>
+    <string name="ok">OK</string>
+    <string name="overlay_channel_desc">Required for camera block overlay</string>
+    <string name="overlay_channel_name">Overlay Service</string>
+    <string name="overlay_permission_required">Overlay permission is required to show blocking screen</string>
+    <string name="permission_description">Give necessary permissions for smooth working of an application</string>
+    <string name="permission_manager">Permission Manager</string>
+    <string name="pm">PM</string>
+    <string name="protected_app">Protected</string>
+    <string name="repeat_daily">Repeat every day</string>
+    <string name="save">Save</string>
+    <string name="save_schedule">Save Schedule</string>
+    <string name="schedule_block">Schedule Block</string>
+    <string name="schedule_cleared">Schedule cleared</string>
+    <string name="schedule_list">SCHEDULE LIST</string>
+    <string name="schedule_saved">Schedule saved</string>
+    <string name="schedule_time_format">%s - %s</string>
+    <string name="scheduled_block_ended">Scheduled block ended</string>
+    <string name="scheduled_block_started">Scheduled block started</string>
+    <string name="screen_overlay">Screen Overlay</string>
+    <string name="screen_overlay_desc">To protect camera privacy</string>
+    <string name="search_application">Search application...</string>
+    <string name="select_time">Select Time</string>
+    <string name="selected_days">Selected Days</string>
+    <string name="set_schedule_everyday">Set Schedule For Everyday ?</string>
+    <string name="start_time">Start Time</string>
+    <string name="title_main">Block Camera &amp; Microphone</string>
+    <string name="unblock">UNBLOCK</string>
+    <string name="unblock_camera">UNBLOCK CAMERA</string>
+    <string name="unblock_mic">UNBLOCK MICROPHONE</string>
+    <string name="whitelist_note">* Note : Only selected apps will be blocked.</string>
+    <style name="ActionButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="backgroundTint">@color/primary</item>
+    </style>
+    <style name="BlockButton">
+        <item name="android:layout_width">180dp</item>
+        <item name="android:layout_height">180dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="CardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+    <style name="Theme.JBlocker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        
+        <item name="colorControlActivated">@color/green</item>
+        <item name="colorSwitchThumbNormal">@color/white</item>
+    </style>
+    <style name="Theme.JBlocker.Splash" parent="Theme.JBlocker">
+        <item name="android:windowBackground">@color/primary</item>
+    </style>
+</resources>

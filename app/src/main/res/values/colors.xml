@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Theme - iOS Blue -->
+    <color name="primary">#007AFF</color>
+    <color name="primary_dark">#0056CC</color>
+    <color name="primary_light">#4DA3FF</color>
+    <color name="accent">#007AFF</color>
+    
+    <!-- Base Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background">#F2F2F7</color>
+    
+    <!-- Gray Scale -->
+    <color name="gray_light">#F0F2F5</color>
+    <color name="gray">#8E8E93</color>
+    <color name="gray_dark">#6E6E73</color>
+    
+    <!-- Status Colors -->
+    <color name="red">#FF3B30</color>
+    <color name="red_dark">#C62828</color>
+    <color name="red_light">#FFEBEE</color>
+    <color name="green">#34C759</color>
+    <color name="green_dark">#2E7D32</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="orange">#FF9500</color>
+    
+    <!-- Block States -->
+    <color name="blocked">#FF3B30</color>
+    <color name="unblocked">#34C759</color>
+    <color name="overlay_background">#F0000000</color>
+    <color name="block_button_blocked">#FF3B30</color>
+    <color name="block_button_unblocked">#34C759</color>
+    
+    <!-- Alias for teal (now iOS blue) -->
+    <color name="teal">#007AFF</color>
+    <color name="teal_dark">#0056CC</color>
+    
+    <!-- UI Elements -->
+    <color name="day_selected">#007AFF</color>
+    <color name="day_unselected">#E5E5EA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_border">#E5E5EA</color>
+    <color name="text_hint">#8E8E93</color>
+    <color name="divider">#E5E5EA</color>
+    
+    <!-- Switch Colors -->
+    <color name="switch_on">#34C759</color>
+    <color name="switch_off">#E5E5EA</color>
+    
+    <!-- Schedule Card -->
+    <color name="schedule_card_border">#007AFF</color>
+    <color name="schedule_card_bg">#F0F8FF</color>
+</resources>
